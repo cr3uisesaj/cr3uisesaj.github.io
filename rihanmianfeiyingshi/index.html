@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩免费_日韩免费观看_日韩免费在线</title>
+<meta name="description" content="日韩免费影视资讯平台，汇聚日韩免费在线观看信息、剧集榜单与影评解读，每日更新日韩免费内容指南与观影参考。">
+<meta name="keywords" content="日韩免费,日韩免费观看,日韩免费在线,日韩剧,日韩影视">
+<meta name="author" content="日韩免费资讯">
+<meta property="og:title" content="日韩免费_日韩免费观看_日韩免费在线">
+<meta property="og:description" content="日韩免费影视资讯平台，汇聚日韩免费在线观看信息、剧集榜单与影评解读。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-dark:#1c4fc4;
+  --brand-soft:#e8f0ff;
+  --accent:#f2684a;
+  --ink:#1b2233;
+  --ink-2:#465066;
+  --line:#dfe5f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(24,42,88,.10);
+  --shadow-lg:0 18px 44px rgba(24,42,88,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.92rem + .25vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;letter-spacing:.3px}
+h2{font-size:clamp(1.35rem,1.05rem + 1.1vw,2rem);margin:0 0 .6em}
+h3{font-size:clamp(1.08rem,.98rem + .5vw,1.32rem);margin:0 0 .5em}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;z-index:99;background:#fff;padding:8px 14px;border-radius:8px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{font-size:1.28rem;font-weight:800;color:var(--brand-dark);letter-spacing:1px;display:flex;align-items:center;gap:8px}
+.logo::before{content:"";width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,var(--brand),var(--accent))}
+.nav-toggle{display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-dark);font-size:1.2rem;border-radius:10px;padding:6px 12px;cursor:pointer}
+.site-nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0}
+.site-nav a{display:inline-block;padding:8px 13px;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;transition:.2s}
+.site-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:4px 8px}
+.search-box input{border:0;background:transparent;padding:7px 6px;font-size:.92rem;width:150px;color:var(--ink)}
+.search-box input:focus{outline:none}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:8px;padding:6px 11px;cursor:pointer;font-size:.88rem}
+.search-box button:hover{background:var(--brand-dark)}
+.search-tip{font-size:.84rem;color:var(--ink-2);margin:6px 0 0;min-height:1.2em}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(160deg,#132a5e 0%,#22489f 55%,#2f6fed 100%);color:#fff;overflow:hidden;padding:clamp(48px,7vw,90px) 0}
+.hero::after{content:"";position:absolute;right:-8vw;top:-12vw;width:46vw;height:46vw;background:radial-gradient(circle,rgba(242,104,74,.42),transparent 60%);border-radius:50%}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;z-index:2}
+.hero h1{font-size:clamp(1.75rem,1.2rem + 2.4vw,3rem);margin:0 0 .5em}
+.hero .lead{font-size:clamp(1rem,.94rem + .4vw,1.16rem);color:#dbe6ff;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-block;padding:12px 24px;border-radius:12px;font-weight:700;border:0;cursor:pointer;font-size:.96rem;transition:.22s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d9522f;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);padding:20px;backdrop-filter:blur(6px)}
+.hero-card h3{color:#fff;font-size:1.05rem}
+.hero-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.hero-list li{display:flex;gap:12px;align-items:flex-start;font-size:.94rem;color:#e6eeff}
+.hero-list .num{flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.82rem}
+
+/* sections */
+section{padding:clamp(40px,5.5vw,74px) 0}
+.section-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:26px}
+.section-head p{margin:0;color:var(--ink-2);max-width:60ch}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--brand);background:var(--brand-soft);padding:3px 12px;border-radius:99px;margin-bottom:10px}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);padding:8px 18px;border-radius:99px;cursor:pointer;font-size:.9rem;font-weight:600;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.count-note{font-size:.86rem;color:var(--ink-2);margin-bottom:14px}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#dde6f7}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:16px 16px 6px;flex:1}
+.card-tag{display:inline-block;font-size:.74rem;font-weight:800;color:var(--brand-dark);background:var(--brand-soft);padding:2px 10px;border-radius:99px;margin-bottom:8px}
+.card h3{font-size:1.06rem;margin-bottom:.4em}
+.card p{font-size:.9rem;color:var(--ink-2);line-height:1.65}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 16px 14px;border-top:1px solid var(--line);margin-top:10px}
+.like-btn,.fav-btn{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:5px 13px;font-size:.84rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:.2s}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:#ffe9e4;border-color:var(--accent);color:#c8451f}
+.fav-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.checks li{padding-left:30px;position:relative;font-size:.95rem;color:var(--ink-2)}
+.checks li::before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:6px;background:var(--brand-soft);color:var(--brand-dark);font-size:.78rem;font-weight:800;display:grid;place-items:center}
+.checks strong{color:var(--ink)}
+
+/* timeline */
+.timeline{position:relative;padding-left:26px;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding-bottom:24px}
+.timeline li::before{content:"";position:absolute;left:-26px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft)}
+.timeline time{display:inline-block;font-size:.82rem;font-weight:800;color:var(--brand-dark);background:var(--brand-soft);padding:2px 10px;border-radius:99px;margin-bottom:6px}
+.timeline h3{font-size:1.02rem;margin-bottom:.3em}
+.timeline p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:16px 18px;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .icon{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:.95rem;transition:transform .25s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:16px}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* cta band */
+.cta-band{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:22px;padding:clamp(28px,4vw,50px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.cta-band h2{color:#fff;margin-bottom:.3em}
+.cta-band p{color:#dce7ff;margin:0;max-width:56ch}
+
+/* footer */
+.site-footer{background:#111a2e;color:#b6c2da;padding:clamp(36px,4.5vw,58px) 0 26px;margin-top:10px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 12px}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.site-footer a{color:#b6c2da;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.84rem;color:#8b98b3}
+.copy-btn{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#dce4f5;border-radius:10px;padding:8px 16px;cursor:pointer;font-size:.86rem;font-weight:600}
+.copy-btn:hover{background:rgba(255,255,255,.2)}
+.copy-btn.ok{background:#1f9d6b;border-color:#1f9d6b;color:#fff}
+
+/* floating */
+#backTop{position:fixed;right:18px;bottom:22px;width:48px;height:48px;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:70}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#111a2e;color:#fff;padding:11px 22px;border-radius:99px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:var(--shadow-lg)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:120px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;padding:10px 4vw 16px;gap:2px}
+  .site-nav a{display:block}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .search-box{order:3;width:100%}
+  .search-box input{width:100%}
+  .cards{grid-template-columns:1fr 1fr;gap:14px}
+  .card-body{padding:12px 12px 4px}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">日韩免费</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#trending">热门榜单</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">日韩动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索剧集或资讯" aria-label="搜索日韩免费相关内容">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+  <p class="search-tip wrap" id="searchTip" aria-live="polite"></p>
+</header>
+
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>日韩免费影视资讯，一次看懂当季精选</h1>
+      <p class="lead">围绕日韩免费内容，我们把在线观看信息、剧集榜单与影评解读整理成清晰可读的参考。无论是想快速了解当季热门，还是寻找日韩免费观看的靠谱思路，都能在这里找到要点。</p>
+      <div class="hero-actions">
+        <a href="#trending" class="btn btn-primary">查看热门榜单</a>
+        <a href="#guide" class="btn btn-ghost">阅读观看指南</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h3>今日关注三条</h3>
+      <ul class="hero-list">
+        <li><span class="num">1</span><span>冬季档日剧新作密集上线，都市情感题材热度抬头。</span></li>
+        <li><span class="num">2</span><span>韩剧悬疑线口碑走高，观众更看重剧本节奏与人物弧光。</span></li>
+        <li><span class="num">3</span><span>短篇迷你剧成为日韩免费观看的新选择，单集时长更友好。</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<main id="main">
+
+<section id="trending">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">TRENDING</span>
+        <h2>热门榜单与日韩免费内容速览</h2>
+      </div>
+      <p>按题材筛选当季关注度较高的作品，点击标签即可切换列表，卡片上的点赞与收藏会即时记录你的偏好。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="题材筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="jpdrama">日剧</button>
+      <button class="chip" data-filter="kddrama">韩剧</button>
+      <button class="chip" data-filter="movie">电影</button>
+      <button class="chip" data-filter="variety">综艺</button>
+    </div>
+    <p class="count-note" id="countNote">共展示 8 条内容</p>
+
+    <div class="cards" id="cardList">
+      <article class="card reveal" data-cat="jpdrama" data-title="冬季海岸都市情感剧">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1507924538820-ede94a04019d?auto=format&fit=crop&w=800&q=70" alt="日剧冬季海岸都市情感剧的海滨画面" loading="lazy"></div>
+        <div class="card-body">
+          <span class="card-tag">日剧</span>
+          <h3>冬季海岸都市情感剧</h3>
+          <p>以海边小城的咖啡馆为舞台，讲述两位成年人的重聚与和解。节奏克制，生活细节扎实，适合喜欢慢热叙事的观众。</p>
+        </div>
+        <div class="card-foot">
+          <button class="like-btn" data-likes="128">👍 128</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="kddrama" data-title="悬疑推理长篇韩剧">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="悬疑推理长篇韩剧中夜色街区的氛围镜头" loading="lazy"></div>
+        <div class="card-body">
+          <span class="card-tag">韩剧</span>
+          <h3>悬疑推理长篇韩剧</h3>
+          <p>十六集篇幅铺开层层反转，线索回收严谨。对人物动机的刻画比单纯解谜更耐看，是近期口碑稳定的代表。</p>
+        </div>
+        <div class="card-foot">
+          <button class="like-btn" data-likes="264">👍 264</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="movie" data-title="治愈系喜剧电影">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="治愈系喜剧电影中影院座椅的温暖灯光" loading="lazy"></div>
+        <div class="card-body">
+          <span class="card-tag">电影</span>
+          <h3>治愈系喜剧电影</h3>
+          <p>小人物群像串联起一场荒诞又温馨的相遇，笑点来自生活本身。适合周末放松时观看，观后回味轻快。</p>
+        </div>
+        <div class="card-foot">
+          <button class="like-btn" data-likes="87">👍 87</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="variety" data-title="料理慢综艺季播">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=70" alt="料理慢综艺季播中厨房备菜的近景" loading="lazy"></div>
+        <div class="card-body">
+          <span class="card-tag">综艺</span>
+          <h3>料理慢综艺季播</h3>
+          <p>没有强冲突剪辑，把时间留给烹饪和聊天。每集围绕一道菜展开，是日韩免费综艺里难得的舒缓选择。</p>
+        </div>
+        <div class="card-foot">
+          <button class="like-btn" data-likes="51">👍 51</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="jpdrama" data-title="职场女性成长日剧">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="职场女性成长日剧里都市办公室的讨论场景" loading="lazy"></div>
+        <div class="card-body">
+          <span class="card-tag">日剧</span>
+          <h3>职场女性成长日剧</h3>
+          <p>聚焦中层职员的日常困境，台词锋利又不失温柔。对职场关系的描写颇具参考价值，讨论度持续走高。</p>
+        </div>
+        <div class="card-foot">
+          <button class="like-btn" data-likes="173">👍 173</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="kddrama" data-title="都市爱情轻喜剧">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70" alt="都市爱情轻喜剧中明亮的客厅生活场景" loading="lazy"></div>
+        <div class="card-body">
+          <span class="card-tag">韩剧</span>
+          <h3>都市爱情轻喜剧</h3>
+          <p>节奏明快，误会与巧合铺排得当。配角线颇有惊喜，适合想在日韩免费内容中找轻松氛围的观众。</p>
+        </div>
+        <div class="card-foot">
+          <button class="like-btn" data-likes="142">👍 142</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="movie" data-title="历史题材剧情片">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=800&q=70" alt="历史题材剧情片中复古建筑的质感画面" loading="lazy"></div>
+        <div class="card-body">
+          <span class="card-tag">电影</span>
+          <h3>历史题材剧情片</h3>
+          <p>美术与服饰考究，叙事选取一段较少被讲述的年代切片。适合对日韩电影史感兴趣、愿意慢慢看的观众。</p>
+        </div>
+        <div class="card-foot">
+          <button class="like-btn" data-likes="96">👍 96</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="variety" data-title="音乐旅行纪录综艺">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=70" alt="音乐旅行纪录综艺中现场演奏的乐器特写" loading="lazy"></div>
+        <div class="card-body">
+          <span class="card-tag">综艺</span>
+          <h3>音乐旅行纪录综艺</h3>
+          <p>跟随音乐人走访不同城市，把演出与旅途见闻交织在一起。画面舒服，配乐出色，适合当作背景陪伴。</p>
+        </div>
+        <div class="card-foot">
+          <button class="like-btn" data-likes="64">👍 64</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guide" style="background:#fff">
+  <div class="wrap split">
+    <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="观众在客厅使用平板观看日韩免费剧集的场景" loading="lazy">
+    <div class="reveal">
+      <span class="eyebrow">GUIDE</span>
+      <h2>日韩免费观看的实用指南</h2>
+      <p>想高效地找到合适的日韩免费内容，关键在于把需求拆清楚：想看什么题材、能投入多少时间、更在意画面还是剧情。下面几条经验可以帮你少走弯路。</p>
+      <ul class="checks">
+        <li><strong>先定篇幅。</strong>长篇适合追更，迷你剧与电影更适合碎片时间，避免看着看着就中断。</li>
+        <li><strong>看评分不如看评论。</strong>短评里关于节奏、结局的评价往往比总分更能说明问题。</li>
+        <li><strong>留意字幕版本。</strong>不同翻译对台词味道影响不小，日韩免费内容尤其明显。</li>
+        <li><strong>保护设备与账号。</strong>选择正规渠道，避免来源不明的播放页面与弹窗广告。</li>
+        <li><strong>记录观感。</strong>用收藏夹分类，下次想回看时不用重新翻找。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">NEWS</span>
+        <h2>日韩动态与行业观察</h2>
+      </div>
+      <p>从制作、播出到观众口碑，记录与日韩免费内容相关的近期动态。</p>
+    </div>
+
+    <ol class="timeline">
+      <li class="reveal">
+        <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+        <h3>冬季档排播密集，都市题材占比提升</h3>
+        <p>多家制作方集中上线都市情感与职场题材，短集数、高密度的编排方式逐渐成为主流。观众反馈显示，节奏明快的作品更容易在前两集留住人。</p>
+      </li>
+      <li class="reveal">
+        <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+        <h3>悬疑线口碑走高，剧本完整度成为关键</h3>
+        <p>近期多部韩剧悬疑作品在社交平台形成讨论，观众更关注线索是否回收、动机是否成立。业内人士认为，观众对逻辑的敏感度正在提高。</p>
+      </li>
+      <li class="reveal">
+        <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+        <h3>慢综艺回归，生活质感成卖点</h3>
+        <p>料理、旅行、音乐类慢综艺在日韩免费综艺中保持稳定热度。相较强戏剧冲突，这类内容更倚重氛围与真实反应，适合家庭场景观看。</p>
+      </li>
+      <li class="reveal">
+        <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+        <h3>字幕质量受重视，多语版本并行发布</h3>
+        <p>为照顾不同地区的观众，不少发行方同步推出多语种字幕，并邀请熟悉本地语境的译者参与。翻译风格直接影响观感，也影响日韩免费观看的口碑传播。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">GUIDANCE</span>
+        <h2>不同类型观众的日韩免费选择建议</h2>
+      </div>
+      <p>观影习惯差异很大，下面的分类建议可以帮你更快锁定方向。</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card-body">
+          <span class="card-tag">通勤族</span>
+          <h3>碎片时间优先</h3>
+          <p>单集 30 分钟以内的迷你剧与单元剧更合适，每集自成段落，中途下车也不影响连贯性。收藏列表建议只留两三部，减少选择成本。</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-body">
+          <span class="card-tag">周末宅家</span>
+          <h3>长线追更体验</h3>
+          <p>选择完整度高、支线扎实的长篇作品，配合大屏观看更舒服。提前看一眼分集简介，能避免在关键剧情处被打断。</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-body">
+          <span class="card-tag">家庭场景</span>
+          <h3>共看友好内容</h3>
+          <p>料理综艺、纪录片与治愈系电影更适合一家人同看。画面干净、语速适中、无复杂伏笔，是这类作品共同的特点。</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-body">
+          <span class="card-tag">深度影迷</span>
+          <h3>系列与作者向</h3>
+          <p>可以留意导演与编剧的历年作品，从早期短篇看起，更容易理解风格演变。日韩免费内容里也有不少被低估的独立制作值得挖掘。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">FAQ</span>
+        <h2>关于日韩免费的常见问题</h2>
+      </div>
+      <p>点击问题展开查看答案，覆盖观看渠道、字幕、更新节奏等常见疑问。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">在哪里可以找到正规的日韩免费资源信息？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议优先关注各平台的官方片单与正版发行公告，再对照本页的榜单与动态进行筛选。避免点击来历不明的链接，也不要在陌生页面输入账号密码。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">日韩免费观看时字幕版本该怎么选？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以先试看几分钟，比较台词是否自然、专有名词是否统一。喜欢看细节的观众可留意注释较完整的版本，通勤场景则优先考虑字幕简洁、字号清晰的选择。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么同一部作品的更新节奏在不同地区不一样？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>排播受制于本地播出档期与发行安排，日韩免费内容的信息更新也常与当地档期同步。想避免剧透，可以先用本页的剧集标签做筛选，再按集数跟进。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何判断一部作品是否值得花时间？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>除了评分，建议重点看三点：前两集的节奏是否清晰、主角动机是否成立、评论区是否反复提到同一优点。如果三点都过关，通常不会太失望。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">本页的点赞和收藏会保存吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>点赞与收藏只作用于当前页面状态，用于验证你的交互反馈，不会上传到服务器。刷新页面后会回到初始数值。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <h2>把这份日韩免费清单收进收藏夹</h2>
+        <p>更新日程跟进当季片单，也欢迎把本页链接分享给同样关注日韩免费内容的朋友，一起讨论剧情与字幕版本。</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn btn-primary" id="shareBtn">复制分享链接</button>
+        <a href="#trending" class="btn btn-ghost">回到榜单</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>日韩免费</h4>
+        <p style="font-size:.9rem;max-width:34ch">聚焦日韩免费影视资讯，提供榜单、指南与动态观察，帮助观众更高效地选择想看的内容。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#trending">热门榜单</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#trending">日剧精选</a></li>
+          <li><a href="#trending">韩剧精选</a></li>
+          <li><a href="#news">行业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">更新节奏</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日韩免费 · 内容仅供观影参考</span>
+      <button class="copy-btn" id="copyBtn">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日韩免费",
+  "alternateName":"日韩免费资讯",
+  "url":"https://example.com/",
+  "description":"日韩免费影视资讯平台，汇聚日韩免费在线观看信息、剧集榜单与影评解读，每日更新日韩免费内容指南与观影参考。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script>
+(function(){
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* active nav on scroll */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140, idx=0;
+    sections.forEach(function(s,i){ if(s&&s.offsetTop<=pos) idx=i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active',i===idx); });
+  },{passive:true});
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* like */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.like-btn');
+    if(!btn) return;
+    var n=parseInt(btn.getAttribute('data-likes'),10);
+    if(btn.classList.contains('liked')){
+      btn.classList.remove('liked');
+      btn.setAttribute('data-likes',n-1);
+      btn.textContent='👍 '+(n-1);
+    }else{
+      btn.classList.add('liked');
+      btn.setAttribute('data-likes',n+1);
+      btn.textContent='👍 '+(n+1);
+      showToast('已点赞，感谢你的反馈');
+    }
+  });
+
+  /* favorite */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.fav-btn');
+    if(!btn) return;
+    var saved=btn.classList.toggle('saved');
+    btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+    showToast(saved?'已加入收藏':'已取消收藏');
+  });
+
+  /* filter chips */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardList .card');
+  var countNote=document.getElementById('countNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      cards.forEach(function(card){
+        var ok=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=ok?'':'none';
+        if(ok) shown++;
+      });
+      countNote.textContent='共展示 '+shown+' 条内容';
+    });
+  });
+
+  /* search */
+  var input=document.getElementById('searchInput');
+  var tip=document.getElementById('searchTip');
+  function doSearch(){
+    var q=input.value.trim();
+    if(!q){tip.textContent='';return;}
+    var shown=0;
+    cards.forEach(function(card){
+      var t=(card.getAttribute('data-title')||'')+card.textContent;
+      var ok=t.indexOf(q)>-1;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    countNote.textContent='搜索“'+q+'”，匹配 '+shown+' 条内容';
+    tip.textContent=shown?'已筛选出 '+shown+' 条与“'+q+'”相关的内容':'未找到与“'+q+'”匹配的内容，试试其他关键词';
+    document.getElementById('trending').scrollIntoView({behavior:'smooth'});
+  }
+  document.getElementById('searchBtn').addEventListener('click',doSearch);
+  input.addEventListener('keydown',function(e){ if(e.key==='Enter') doSearch(); });
+  input.addEventListener('input',function(){ if(input.value.trim()===''){tip.textContent='';} });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* copy link */
+  function copyLink(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast(url);});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast(url);}
+      document.body.removeChild(ta);
+    }
+  }
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      copyLink();
+      copyBtn.classList.add('ok');
+      copyBtn.textContent='已复制 ✓';
+      setTimeout(function(){copyBtn.classList.remove('ok');copyBtn.textContent='复制本页链接';},2000);
+    });
+  }
+  document.getElementById('shareBtn').addEventListener('click',copyLink);
+
+  /* back to top */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* reveal on scroll */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>
